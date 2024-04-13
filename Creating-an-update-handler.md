@@ -1,5 +1,3 @@
-# Creating an update handler
-
 What do you want to do with the updates discovered by CPITracker? Some users might want to post them to Slack or Microsoft Teams. Others to log them in a spreadsheet. Others still to send out an email. The possibilities are many and varied and that is exactly why CPITracker does not try to anticipate them all.
 
 Instead, CPITracker hands all detected updates off to an update handler integration flow. This integration flow does not ship with CPITracker; it is developed by you. In it, you implement your particular logic for consuming CPITracker updates, whatever that might be. This gives you the flexibility to do exactly what you want with the updates while keeping the complexity of CPITracker down.
@@ -8,7 +6,7 @@ CPITracker and the update handler use the ProcessDirect adapter to communicate. 
 
 ProcessDirect communication is synchronous, but you do not have to return anything from your update handler integration flow (CPITracker does not process the update handler response).
 
-## The updates XML format
+# The updates XML format
 
 When CPITracker calls your update handler via ProcessDirect, it passes along an XML payload containing at least one update. Here is an example:
 
@@ -31,6 +29,6 @@ CPITracker validates the payload before passing it to your update handler. The s
 * The date and time in the `discovered` element is in the UTC time zone
 * The document always contains at least one `update` element
 
-## Testing your update handler
+# Testing your update handler
 
 To test your update handler integration flow, set up a separate integration flow with a receiver ProcessDirect channel configured with the address of your update handler's ProcessDirect sender channel. The repository contains a sample updates XML document (`update-handler/sample-updates.xml`) that you can pass to your update handler for testing purposes. The document contains three actual updates from April, 2024.
