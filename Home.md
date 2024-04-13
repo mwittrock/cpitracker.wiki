@@ -1,3 +1,5 @@
+![CPITracker logo](https://github.com/mwittrock/cpitracker/blob/main/graphics/cpitracker.png?raw=true)
+
 Welcome to the CPITracker documentation wiki!
 
 At the moment, the following pages are available:
