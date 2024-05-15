@@ -4,6 +4,8 @@ Welcome to the CPITracker documentation wiki!
 
 At the moment, the following pages are available:
 
+* [[What's new in CPITracker|What's-new-in-CPITracker]]: What's new in each version of CPITracker.
+
 * [[The history of CPITracker|The-history-of-CPITracker]]: Some notes on how CPITracker originally came about.
 
 * [[Installing and configuring CPITracker|Installing-and-configuring-CPITracker]]: Instructions on how to get CPITracker up and running in your own tenant.
