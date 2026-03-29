@@ -13,7 +13,8 @@ By and large, yes. The old version did not have a separate update handler and th
 Right now the following characteristics are tracked:
 
 * The Apache Camel version
-* The Groovy version
+* The Groovy version of the 1.x Script step
+* The Groovy version of the 2.x Script step
 * The JavaScript engine version
 * The SAP Cloud Integration version number (currently only on Neo)
 * The SAP Cloud Integration runtime version number (currently only on Cloud Foundry)
